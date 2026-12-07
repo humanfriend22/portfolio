@@ -1,0 +1,61 @@
+---
+title: "The Friction Circle"
+summary: "AP Calculus BC final project: how fast can a car drive around a path?"
+stack: [Calculus, Bézier Curves, Numerical Integration]
+course: AP Calculus BC
+start: 5/2/2026
+---
+
+How fast can a car drive around a path?
+
+## Scenario
+
+First, we need a path, defined parametrically as a Bézier curve. Our "car" is a block with a mass, acted upon by gravity and opposing friction, moving along the path.
+
+## Constraints
+
+Friction is what keeps the block on the path, so total acceleration can never exceed what friction provides. The car and its passengers also have practical limits, which together define a maximum acceleration magnitude.
+
+## The Friction Circle
+
+The car has a maximum acceleration magnitude, but it can't spend all of it speeding up. The curve demands some of it as centripetal acceleration just to stay on the path. So depending on the curve, the tangential acceleration available is limited. Plotted, the combinations of tangential and centripetal acceleration the car can use form a circle: the friction circle.
+
+## First approach: integrate over distance
+
+Normally we integrate acceleration twice over time to get distance. Here we know the distance and need the time. Writing out the relationships gives a differential equation in terms of distance `s`, which lets us use Euler's Method with steps of distance instead of time.
+
+Once we have the velocity at every point, we find the time the car takes to cross each segment and add them up (Riemann sums, the trapezoidal rule, etc.).
+
+There's a slight issue with this differential equation, though.
+
+## Second approach: kinematics
+
+Zoom into a microscopic segment of the curve and it's just a straight line, so plain 1D kinematics applies. Euler's Method turns out to be the same idea in a simpler form.
+
+## Forward and backward pass
+
+Integrating only from the start doesn't give the real speed at every point, because the equation doesn't know it may need to slow down for a curve ahead. It just keeps accelerating.
+
+The fix is to integrate again from the end of the curve. In both passes the speed is capped by the initial constraint, so no engine can push the car past what friction allows. Without braking, though, the car would still arrive too fast at an upcoming curve.
+
+When a value depends on the future but the future isn't in the equation itself, you need a backward pass to account for it.
+
+## Summary
+
+1. Define the curve and constraints.
+2. Calculate derivatives, curvature and radius.
+3. Split the curve into segments (trapezoid rule with `v(t)`).
+4. Use the kinematics equation to find the velocity at the next point, given a distance and acceleration.
+5. Cap the velocity so it's actually possible.
+6. Remember the velocity at every point.
+7. Repeat step 4 backwards.
+8. Take the minimum of the forward and backward velocities.
+9. Since `d = rt`, use each segment's velocity to find its time.
+10. Sum the segment times.
+
+## Results
+
+Tested on two paths:
+
+- **Lombard Street**, San Francisco: 130 m long, 13 m of height change.
+- **Dublin Blvd to DVHS**.

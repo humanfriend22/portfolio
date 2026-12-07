@@ -4,25 +4,10 @@ title: Resume
 
 # Resume
 
-## Education
+My technical experience centers on programming and hardware. As captain of Gael Force Robotics, I programmed our competition robot in C++, helped the team qualify for the state championships in 2024 and 2025, and redesigned the club website. I also built a Raspberry Pi timelapse camera system to track a mycorrhizae experiment for an Environmental Sustainability class.
 
-**Dublin High School**, Dublin, CA. Class of 2027. Dublin Engineering and Design Academy (engineering certificate, in progress). Coursework: Honors Digital Electronics, Multivariable Calculus (UCSD Extension), AP Calculus BC, AP Statistics, Principles of Engineering, Computer Integrated Manufacturing.
+I enjoy sharing what I learn. As vice president of the Computer Science Club, I teach mini-lessons on Python, programming, and hackathons. I am the treasurer of the Aerospace Club, and I have volunteered at robotics outreach events such as GirlPowered, at a dog shelter, and as an assistant Telugu teacher with Manabadi.
 
-## Experience
+<p><a class="link" href="/resume.pdf" target="_blank" rel="noopener"><strong>Click here to download my resume (PDF)</strong></a></p>
 
-- **Captain** (2025–present) and **lead programmer** (2024–present), Gael Force Robotics. Wrote the autonomous routines (PID control, odometry) that qualified the team for state; built the club’s website.
-- **Treasurer**, Aerospace Club.
-- **Mentee**, DEDA STEM mentor program, with two Lawrence Livermore National Laboratory researchers (2025–26).
-- **Volunteer**: robotics outreach (Showcase Day, GirlPowered, Battle of the Bay), a dog shelter, and Manabadi (assistant teacher, Telugu).
-
-## Projects
-
-- **[GFR Website 2.0](/projects/gfr-website/)**: Nuxt and Firebase site with an admin panel for a robotics club.
-- **[ESP32 thermostats](/projects/thermostats/)** and **[garage opener](/projects/garage-opener/)**: DIY smart-home hardware on Home Assistant.
-- **[Friction Circle](/projects/friction-circle/)**: numerical path-speed simulation from my calculus final.
-- **[VEX autonomous programming](/projects/vex-autonomous/)**: PID and odometry for competition robots.
-- **[Mycorrhizae timelapse](/projects/timelapse/)**: six Raspberry Pi cameras for a class experiment.
-
-## Skills
-
-**Languages:** TypeScript, JavaScript, Python, C++, Go, Swift. **Web:** Vue, Nuxt, Firebase, Tailwind. **Hardware:** ESP32, ESPHome, Raspberry Pi, Home Assistant, Fusion 360, 3D printing. **Robotics:** PID control, odometry, VEX V5. **Languages spoken:** English, Telugu.
+<iframe src="/resume.pdf" title="Resume of Saketh Chakravadhanula" style="width:100%;height:1100px;border:1px solid var(--line)"></iframe>
