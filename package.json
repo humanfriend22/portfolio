@@ -10,8 +10,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "new": "bun scripts/new.ts",
-    "convert": "bun scripts/convert-images.ts"
+    "new": "nub scripts/new.ts",
+    "convert": "nub scripts/convert-images.ts"
   },
   "dependencies": {
     "@astrojs/markdown-satteri": "^0.4.7",
@@ -20,6 +20,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.8",
     "astro-auto-import": "^0.6.0",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
@@ -28,5 +29,12 @@
     "@types/node": "^26.6.6",
     "heic-convert": "^2.1.0",
     "typescript": "^7.0.2"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "nub",
+      "version": "^0.11.3",
+      "onFail": "ignore"
+    }
   }
 }
